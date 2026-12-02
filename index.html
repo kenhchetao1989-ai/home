@@ -55,5 +55,11 @@ function update(){const q=search.value.trim().toLocaleLowerCase('vi');let count=
 buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.toggle('active',x===b));category=b.dataset.filter;update()}));search.addEventListener('input',update);document.getElementById('year').textContent=new Date().getFullYear();
 document.querySelectorAll('.placeholder').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();alert('Ứng dụng "'+a.dataset.name+'" chưa được gắn URL. Hãy sửa href="#" trong file index.html thành link GitHub Pages của ứng dụng.')}))
 </script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NFC3QD7H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </body>
 </html>
