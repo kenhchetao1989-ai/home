@@ -17,10 +17,7 @@
     "/lichtuancuu/": "G-V7V486KR5B",
     "/count-down/": "G-CGKZ986SWM",
     "/licham-cd/": "G-GN09S7EJMJ",
-    "/taphoa-luan/": "G-RTTE9MYEK2",
-
-    // Thay bằng Measurement ID thật của lịch tuần cửu
-    "/lichtuancuu/": "G-REPLACE_WITH_LICHTUANCUU_ID"
+    "/taphoa-luan/": "G-RTTE9MYEK2"
   };
 
   // Lấy đường dẫn hiện tại
