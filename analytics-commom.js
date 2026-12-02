@@ -17,7 +17,9 @@
     "/lichtuancuu/": "G-V7V486KR5B",
     "/count-down/": "G-CGKZ986SWM",
     "/licham-cd/": "G-GN09S7EJMJ",
-    "/taphoa-luan/": "G-RTTE9MYEK2"
+    "/taphoa-luan/": "G-RTTE9MYEK2",
+    "/learn-english/": "G-R7V5QJLHK4",
+    "/luyen-ioe-l1/": "G-DRLC5WXMQ4"
   };
 
   // Lấy đường dẫn hiện tại
